@@ -1,0 +1,6 @@
+@EmployeeReminderAPI_HostAddress = http://localhost:5063
+
+GET {{EmployeeReminderAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
